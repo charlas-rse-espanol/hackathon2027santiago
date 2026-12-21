@@ -65,4 +65,9 @@ más de una etiqueta por categoría.
   -   Gestión y curaduría de datos
   -   Otro (especificar):
 
-<!--
+-->
+
+
+### ¿Te gustaría mentorizar este proyecto?
+
+[ ] Sí
