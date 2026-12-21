@@ -53,4 +53,21 @@ Una vez completados los campos anteriores, agregá al issue las etiquetas
 que correspondan desde el panel "Labels" (columna derecha). Podés elegir
 más de una etiqueta por categoría.
 
-<!--
+* Área disciplinar: ej.: ciencias sociales, bioinformática, astronomía, humanidades digitales, educación, etc.
+* Lenguajes, herramientas y tecnologías: ej.: R, Python, Julia, Quarto, Git/GitHub, Docker, SQL.
+* Nivel de experiencia sugerido para participar: inicial (no se requiere experiencia previa), intermedio o avanzado
+* Tipo de contribuciones bienvenidas
+  -   Código
+  -   Documentación
+  -   Pruebas (testing)
+  -   Traducción / localización al español
+  -   Diseño / accesibilidad
+  -   Gestión y curaduría de datos
+  -   Otro (especificar):
+
+-->
+
+
+### ¿Te gustaría mentorizar este proyecto?
+
+[ ] Sí
